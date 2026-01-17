@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7f7f7;
+    color: #1c1c1c;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    background: #0f0f0f;
+    color: #d4af37;
+}
+
+.logo h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+}
+
+.logo span {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #c9c9c9;
+}
+
+.menu a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #e5e5e5;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #d4af37;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #111, #1a1a1a);
+    color: #fff;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: #cccccc;
+}
+
+.hero button {
+    background: #d4af37;
+    color: #111;
+    border: none;
+    padding: 15px 35px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #b8962e;
+}
+
+/* SECTIONS */
+.section {
+    padding: 80px 20%;
+    text-align: center;
+}
+
+.section h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.section.dark {
+    background: #111;
+    color: #fff;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    padding: 40px;
+    background: #1b1b1b;
+    color: #d4af37;
+    font-size: 18px;
+    border: 1px solid #2a2a2a;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #d4af37;
+}
+
+/* FORM */
+.form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.form input,
+.form textarea {
+    margin-bottom: 15px;
+    padding: 14px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.form button {
+    background: #111;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    padding: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form button:hover {
+    background: #d4af37;
+    color: #111;
+}
+
+/* FOOTER */
+.footer {
+    background: #0f0f0f;
+    color: #777;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
